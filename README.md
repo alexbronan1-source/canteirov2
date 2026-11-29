@@ -1,1 +1,2 @@
-# canteirov2
+# canteiro-app
+Sistema de gestão de obras Canteiro
